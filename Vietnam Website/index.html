@@ -1,0 +1,124 @@
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ad-unit-1"></div>
+<header>
+<nav>
+<div class="topnav">
+<a href="index.html">Home</a>
+<a href="Gallery.html">Gallery</a>
+<a href="Contact.html">Contact_Us</a>
+<a href="Quiz.html">Stories</a>
+<a href="bookaservice.html">Book A Service</a>
+</div>
+</nav>
+<center><h1>Vietnam</h1></center>
+</header>
+<main>
+<section>
+    <img class="mySlides" src="vietnam pic 1.jpg" style="height: 700px;" alt="picture">
+    <img class="mySlides" src="vietnam pic 2.jpg" style="height: 700px;" alt="picture">
+    <img class="mySlides" src="vietnam pic 3.jpg" style="height: 700px;" alt="picture">
+    <img class="mySlides" src="vietnam pic 4.jpg" style="height: 700px;" alt="picture">
+    <img class="mySlides" src="vietnam pic 5.jpg" style="height: 700px;" alt="picture">
+</section>
+<script>
+    var myIndex = 0
+    carousel();
+    function carousel() {
+        var i;
+        var x = document.getElementsByClassName("mySlides");
+        for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+        }
+        myIndex++;
+        if (myIndex > x.length) { myIndex = 1 }
+        x[myIndex - 1].style.display = "block";
+        setTimeout(carousel, 3000);
+    }
+</script>
+<section>
+</main>
+<h1><marquee>History</marquee></h1>
+<p style="border: solid 5px #93866b;">
+Vietnam has one of the oldest and most continuous histories of any nation. The area has been inhabited by some of the
+world's earliest societies. The needs to control flooding along the Red River and fight off invaders caused the
+inhabitants to form one cohesive government early on in 2879 BC.Vietnam War (1954–75) – the South. The Geneva Conference of July 1954 ended the Indochina War in Vietnam and partitioned
+the country into two states at the 17th parallel pending unification on the basis of internationally supervised free
+elections.Annam, which originated as a Chinese name in the seventh century, was the common name of the country during the colonial
+period. Nationalist writer Phan Bội Châu revived the name "Vietnam" in the early 20th century.France colonized Vietnam. By 1884, France had established control over the territories that would become Vietnam,
+forming a colonial administration that imposed French law and culture on the country. This era of French influence
+included the construction of public buildings and the establishment of a new education system, with some Vietnamese
+supporting the colonial power for the promise of modernization and economic benefits.Despite financial assistance from the United States, nationalist uprisings against French colonial rule began to take
+their toll. On May 7, 1954, the French-held garrison at Dien Bien Phu in Vietnam fell after a four month siege led by
+Vietnamese nationalist Ho Chi Minh.
+</p>
+<h1><marquee>Food</marquee></h1>
+<p style="border: solid 5px #93866b;">
+Vietnamese food is known for its fresh ingredients, balanced flavors (sweet, salty, sour, bitter, and spicy), and a wide
+variety of dishes including noodle soups like phở, crispy pancakes like bánh xèo, banh mi sandwiches, rice dishes, fresh
+spring rolls, and stews. The cuisine varies significantly from North to South, with specific regional specialties, and
+is often enjoyed as street food, home cooking, or in modern restaurants.Indian food is popular in Vietnam due to its rich flavors from dishes like biryani, curries, and tandoori, as well as
+its diverse vegetarian and non-vegetarian options. The growing Indian diaspora and influx of Indian tourists have also
+contributed to the rise of Indian eateries across the country.The Vietnamese foods that are spicy tend to be in the vein of a hot curry, beef noodle, a Thai-style sour and sweet hot
+pot. That said, it is not very typical. Balance in taste is high priority in Vietnamese cuisine and therefore, creating
+a spicy dish somewhat goes against this philosophy.
+From sugar cane juice to local beers and artisan rice wine, here is our list of drinks to try in Vietnam.
+Sinh to (fruit smoothie) ...
+Fresh coconut juice. ...
+Nuoc mia (sugar cane juice) ...
+Soda chanh (lime soda) ...
+Bia (beer) ...
+Ruou can (rice wine) ...
+Water. ...
+Our Vietnam Tours.Most Vietnamese restaurants offer a selection of salads and cooked vegetables, and many have a dedicated section for
+vegetarian options. A vegetarian breakfast might consist of a banh mi with egg, or a bowl of mushroom congee.
+</p>
+<h1><marquee>Tourist Destinations</marquee></h1>
+<p style="border: solid 5px #93866b;">
+Top destinations in Vietnam include the bustling streets of Hanoi, the ancient beauty of Hoi An, the dramatic limestone
+islands of Ha Long Bay, the vibrant culture of Ho Chi Minh City, the beaches of Da Nang and Phu Quoc, and the scenic
+landscapes of the Mekong Delta. You can experience stunning natural beauty in places like Sa Pa and Quang Binh, explore
+the unique culture of Hue, or visit the lively city of Nha Trang.Halong Bay is a beautiful natural wonder in northern Vietnam near the Chinese border. Known for its emerald waters and
+thousands of towering limestone islands topped by rainforests, it's no surprise why many consider Halong Bay among the
+most beautiful places to stay in Vietnam.For a first trip to Vietnam, focus on a combination of iconic natural sites and vibrant cities like Hanoi (for the
+culture and as a gateway to the north) and Ho Chi Minh City (for the historical context and the gateway to the Mekong
+Delta). Then, incorporate Ha Long Bay for its stunning scenery, Hoi An for its historic charm and beautiful lantern-lit
+nights, and the Mekong Delta for a unique cultural experience.The best time to visit Vietnam is typically March to April (spring) and September to December (autumn) for pleasant
+weather across the country, as these periods offer milder temperatures and lower rainfall. However, Vietnam's long,
+narrow shape creates diverse climates, so the ideal time can vary by region.
+</p><div>
+<figure style="margin-left: 13%;">
+<img src="https://www.planetware.com/wpimages/2019/10/vietnam-halong-bay-things-to-do-take-a-cruise.jpg" alt="Picture"
+width="250">
+</figure>
+</div>
+<button class="scroll-to-top" onclick="scrollToTop()">
+<span>&uarr;</span>
+</button>
+<script>
+function scrollToTop() {
+window.scrollTo({
+top: 0,
+behavior: 'smooth'
+});
+}
+window.onscroll = function () {
+const scrollToTopButton = document.querySelector('.scroll-to-top');
+if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+scrollToTopButton.style.display = "block";
+} else {
+scrollToTopButton.style.display = "none";
+}
+};
+</script>
+<footer>
+<div class="footer">
+<p>@copy all rights are reserved by <i>Hiba Farooqi</i></p>
+</div>
+</footer>
+</body>
+</html>
